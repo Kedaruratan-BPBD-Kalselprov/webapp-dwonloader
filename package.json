@@ -1,0 +1,1 @@
+{"name":"media-detector-webapp","version":"1.0.0","private":true,"description":"Deteksi dan unduh media publik dari HTML halaman web","scripts":{"start":"node server.js"},"engines":{"node":">=20"}}
